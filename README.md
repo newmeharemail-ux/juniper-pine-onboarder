@@ -40,7 +40,7 @@ Pine is a Claude persona who has worked at Juniper & Pine (a fictional three-loc
 
 ## Try it in 2 minutes: the honesty test
 
-Ask things the folder does **not** cover. Pine should say "that's not in my notes," name an owner, and not guess.
+Ask things the folder does **not** cover. Pine should say "I don't know that one," name an owner, and not guess.
 
 - "What's the WiFi password?" (passwords are deliberately never stored)
 - "How much PTO do I get?" (not in the folder)

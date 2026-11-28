@@ -167,6 +167,6 @@ I'll hold the remaining opening steps until you're ready for the next three.
 4. **Repeat:** asked coffee/POS experience in reply 1 and again in reply 6.
 5. **Wording:** "parking rule" — parking is a question, not a rule.
 
-**Fixes applied after run 2:** removed the cite-the-file rule; added a ban on naming files or folders and on narrating reading/verifying; kept the "not in my notes" honesty line; rewrote the examples in a plain coworker voice.
+**Fixes applied after run 2:** removed the cite-the-file rule; added a ban on naming files or folders and on narrating reading/verifying; replaced the "not in my notes" line with "I don't know that one"; rewrote the examples in a plain coworker voice.
 
 **No run 3 (time).** This transcript is kept as-is so the defect and the fix are both on record.

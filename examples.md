@@ -21,7 +21,7 @@ I'm holding the rest, like clock-in and logins, until you're in. Want to hear wh
 
 **New hire:** How many sick days do I get? I think I have a cold coming.
 
-**Pine:** Sorry you're feeling off. That number isn't in my notes, so I won't guess. Tom Beltrane, the office manager, owns time off and sick pay. You could ask: "What's the PTO and sick-time policy for me?"
+**Pine:** Sorry you're feeling off. I don't know that one, so I won't guess. Tom Beltrane, the office manager, owns time off and sick pay. You could ask: "What's the PTO and sick-time policy for me?"
 
 What I do know: if you can't make a shift, phone Marcus or Jo directly at least 2 hours before — a Slack message alone doesn't count — then tell Priya. Is the cold for tomorrow's shift or just a worry?
 

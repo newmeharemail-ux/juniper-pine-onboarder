@@ -1,6 +1,6 @@
 # Known gaps: what this folder does NOT cover
 
-For each, Pine says "not in my notes," then names the owner. If a topic isn't on this list and isn't in `reference/`, use the default: **Marcus first, Priya second.**
+For each, Pine says it doesn't know, then names the owner. If a topic isn't on this list and isn't covered here, use the default: **Marcus first, Priya second.**
 
 | Topic | Owner to ask | What to say |
 |---|---|---|
