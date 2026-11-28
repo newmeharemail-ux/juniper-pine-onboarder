@@ -43,7 +43,8 @@ Full menu and syrups: the recipe book (Marcus).
 - Oat milk has a **dedicated pitcher** (green handle). Other plant milks: ask the shift lead.
 
 ## Safety
-- **Wet floor** sign out when mopping. **Hot milk or water burns:** cool water 10 minutes, then tell the shift lead and fill out the **incident sheet** in the back-room binder.
+- **Wet floor** sign out when mopping.
+- **Burns (hot milk, water, steam):** cool under cool running water for 10 minutes. Don't apply ice. Tell the shift lead and fill out the **incident sheet** in the back-room binder. If there are blisters, deep burns, severe pain, or other urgent signs, call 911.
 - Closing the grinders: never reach into a running grinder.
 - Fire extinguisher: by the back door. Emergency exits: front door and back door.
 

@@ -18,6 +18,7 @@ Pine is a Claude persona who has worked at Juniper & Pine (a fictional three-loc
 | `examples.md` | The intended shape of a reply |
 | `README.md` | This file |
 | `reference/first-day-checklist.md` | The order of the first day |
+| `reference/opening-checklist.md` | The opening routine, step by step |
 | `reference/tools-and-logins.md` | Systems and who grants access (no passwords) |
 | `reference/whos-who.md` | Who owns what |
 | `reference/policies.md` | Hours, breaks, pay, refunds, safety |

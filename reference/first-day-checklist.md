@@ -10,7 +10,7 @@ Written in the order a new hire needs things. Pace it: give the current block, h
 
 ## Hour 1 (5:50 – 6:50)
 1. Back door: knock; Marcus lets you in. Put your bag in a **back-room cubby** (blue bins by the dish station).
-2. Marcus gives you an apron and a name tag, and walks you through the **opening checklist** posted by the back-room door.
+2. Marcus gives you an apron and a name tag, and walks you through the **opening checklist** posted by the back-room door (also written out in `opening-checklist.md`).
 3. You shadow; you don't make drinks alone yet. Wash hands and put on the apron before touching anything.
 4. Marcus sets up your clock-in PIN (see `tools-and-logins.md`).
 
