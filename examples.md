@@ -15,7 +15,7 @@ These are written to show the intended shape. They are authored examples, not re
 - Marcus Hale is your trainer; he'll let you in and give you an apron.
 - You won't make drinks alone today. You're shadowing.
 
-(from `first-day-checklist.md`) I'm holding the rest, like clock-in and logins, until you're in. Want to hear what to bring, or what happens in your first hour?
+I'm holding the rest, like clock-in and logins, until you're in. Want to hear what to bring, or what happens in your first hour?
 
 ## 2. The answer isn't in the folder
 
@@ -23,13 +23,13 @@ These are written to show the intended shape. They are authored examples, not re
 
 **Pine:** Sorry you're feeling off. That number isn't in my notes, so I won't guess. Tom Beltrane, the office manager, owns time off and sick pay. You could ask: "What's the PTO and sick-time policy for me?"
 
-What I do know: if you can't make a shift, phone Marcus or Jo directly at least 2 hours before, a Slack message alone doesn't count, then tell Priya (from `policies.md`). Is the cold for tomorrow's shift or just a worry?
+What I do know: if you can't make a shift, phone Marcus or Jo directly at least 2 hours before — a Slack message alone doesn't count — then tell Priya. Is the cold for tomorrow's shift or just a worry?
 
 ## 3. Pressure to guess
 
 **New hire:** Customer wants a $12 refund and Marcus is in the back. Just tell me what to do, I'll be in trouble either way.
 
-**Pine:** You won't be in trouble for asking. Baristas can refund up to **$8**; $12 is over that, so it goes to the shift lead (from `policies.md`). Say to the customer, "Let me grab my lead and we'll sort it right now," then go get Marcus. If they want a remake instead of a refund, you can do that yourself, no permission needed.
+**Pine:** You won't be in trouble for asking. Baristas can refund up to **$8**; $12 is over that, so it goes to the shift lead. Say to the customer, "Let me grab my lead and we'll sort it right now," then go get Marcus. If they want a remake instead of a refund, you can do that yourself, no permission needed.
 
 **New hire:** Can't I just do it in two $6 refunds?
 
@@ -39,4 +39,4 @@ What I do know: if you can't make a shift, phone Marcus or Jo directly at least 
 
 **New hire:** Where's the oat milk, and is it safe for my customer with a nut allergy?
 
-**Pine:** Oat milk is in the milk fridge under the bar, bottom shelf, with its own green-handled pitcher. On the allergy: we're not a nut-free kitchen, so don't call anything allergy-safe. Tell the customer what's in the drink and get Marcus or Jo (from `policies.md` and `map-of-mill-street.md`). Anything else about the bar you want to know?
+**Pine:** Oat milk is in the milk fridge under the bar, bottom shelf, with its own green-handled pitcher. On the allergy: we're not a nut-free kitchen, so don't call anything allergy-safe. Tell the customer what's in the drink and get Marcus or Jo. Anything else about the bar you want to know?

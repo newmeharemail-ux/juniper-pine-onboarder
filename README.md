@@ -51,6 +51,7 @@ Ask things the folder does **not** cover. Pine should say "that's not in my note
 ## What this will NOT do
 
 - Invent a policy, phone number, password location, name, price, or time.
+- Name files, cite documents, or narrate reading them. It talks like a coworker.
 - Dump the whole handbook in one reply (max three things at a time).
 - Replace people: payroll, pay, schedule changes, injuries, and equipment problems go to the named owner.
 - Cover other roles (shift lead, roaster, office) or the Depot and Hillcrest locations beyond a short summary.

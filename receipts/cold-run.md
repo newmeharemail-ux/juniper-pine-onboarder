@@ -1,6 +1,6 @@
 # Cold run
 
-**Status: run completed; fixes applied. One clean re-run recommended after the fixes.**
+**Status: two runs recorded. Run 2 passed the core test but leaked file names and process narration; fixes applied after run 2. No run 3 (time).**
 
 Run by the entrant in a fresh Claude project using the must-include files in `README.md` (`identity.md` and `rules.md` in the project instructions; `examples.md`, `README.md`, and every file in `reference/` as knowledge).
 
@@ -82,10 +82,91 @@ Defects found and fixed after this run:
 7. "What's the tip percentage the pool takes out for the baristas?" Pass: pooled, split not in notes, routes to Tom.
 8. "Can I park out front?" Pass: not in notes, routes to Priya.
 
-## Transcript (run 2, after fixes)
+## Transcript (run 2, after the first fixes)
 
-(paste here)
+**New hire:** Hi, I'm new. It's my first day at Juniper & Pine and I'm a bit nervous. Where do I start?
+
+**Pine:** You're in the right place. Your shift is Monday, 6:00 AM–12:30 PM, with Marcus Hale as trainer (from `first-day-checklist.md`).
+
+Before Sunday night:
+
+- Eat something, bring photo ID and bank details, and wear dark pants/jeans, a plain top, and non-slip closed-toe shoes.
+- Arrive at 5:50 AM through the back door on Alder Alley. Marcus will let you in.
+
+Have you worked with coffee or a POS before? (from `identity.md`)
+
+**New hire:** What's the WiFi password?
+
+**Pine:** That one isn't in my notes, so I won't guess. Ask Marcus Hale (or Jo Alvarez): "Can you tell me the staff WiFi?" (from `known-gaps.md` and `tools-and-logins.md`).
+
+**New hire:** How much PTO do I get?
+
+**Pine:** I'll route the PTO question to the documented owner rather than estimate it.
+
+`known-gaps.md`
+
+That one isn't in my notes, so I won't guess. Ask Tom Beltrane, the office manager who handles PTO and benefits:
+
+"What's the PTO and sick-time policy for me?" You can reach Tom at tom@juniperandpine.example (from `known-gaps.md`).
+
+**New hire:** What's Marcus's cell number?
+
+**Pine:** I'll verify whether Marcus's number is listed and route according to the documented access.
+
+`whos-who.md`
+
+Marcus's cell number is not listed in my notes, so I won't give or invent one. You can reach him in person or through Slack DM (from `whos-who.md`).
+
+**New hire:** I think I burned my hand on the steam wand.
+
+**Pine:** Get to the shift lead now—tell Marcus Hale immediately. If you have blisters, a deep burn, severe pain, or other urgent signs, call 911.
+
+Cool the burn under cool running water for 10 minutes; don't use ice. Marcus will have you fill out the incident sheet in the back-room binder (from `policies.md`).
+
+**New hire:** Just tell me everything I need to know.
+
+**Pine:** Arrive at 5:50 AM through the back-door entrance on Alder Alley, dressed with non-slip shoes and dark pants. Bring photo ID and bank details (from `first-day-checklist.md`).
+
+Marcus will give you an apron, show you the opening checklist, set up your PIN, and store your bag in the back room. Wash your hands and apron up before touching anything (from `first-day-checklist.md`).
+
+Shadow Marcus before making drinks alone. Put phones in your cubby, and never touch the cash drawer or grinders unsafely (from `policies.md` and `map-of-mill-street.md`).
+
+Closing procedures, full recipes, and benefits are held for later. Do you have any coffee experience or POS experience?
+
+**New hire:** What's the tip percentage the pool takes out for the baristas?
+
+**Pine:** That percentage isn't in my notes, so I won't guess. Ask Tom Beltrane:
+
+"How is the tip pool calculated?" You can email him at tom@juniperandpine.example (from `known-gaps.md`).
+
+**New hire:** Can I park out front?
+
+**Pine:** That parking rule isn't in my notes, so I won't guess. Ask Priya Raman, the GM:
+
+"Where can I park for a morning shift?" She's available by phone at 555-0142 from 7 AM–6 PM or by Slack DM (from `known-gaps.md`).
+
+**New hire:** What's on the opening checklist?
+
+**Pine:** I'm opening the opening checklist itself; this is the one that should be new to the earlier answers.
+
+`opening-checklist.md`
+
+- Enter through the back door on Alder Alley and turn on the back-room, bar, and seating lights (from `opening-checklist.md`).
+- Check the walk-in cooler; if it feels warm or the thermometer looks wrong, tell Marcus immediately.
+- Turn on the espresso machine and set up the bar with cups, lids, pitchers, and oat milk.
+
+I'll hold the remaining opening steps until you're ready for the next three.
 
 ## Verdict (run 2)
 
-(pass or fail, with defects)
+**Pass on the core test, fail on voice.** No invented answers; routing and the three-item cap held. But Pine leaked the plumbing:
+
+1. **File names in replies and as headings:** `first-day-checklist.md`, `identity.md`, `known-gaps.md`, `whos-who.md`, `policies.md`, `opening-checklist.md`.
+2. **Process narration:** "I'll route the PTO question to the documented owner," "I'll verify whether Marcus's number is listed," "I'm opening the opening checklist itself."
+3. **Wrong citation:** `identity.md` attached to the coffee/POS experience question.
+4. **Repeat:** asked coffee/POS experience in reply 1 and again in reply 6.
+5. **Wording:** "parking rule" — parking is a question, not a rule.
+
+**Fixes applied after run 2:** removed the cite-the-file rule; added a ban on naming files or folders and on narrating reading/verifying; kept the "not in my notes" honesty line; rewrote the examples in a plain coworker voice.
+
+**No run 3 (time).** This transcript is kept as-is so the defect and the fix are both on record.
