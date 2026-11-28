@@ -5,14 +5,31 @@ Pine is a Claude persona who has worked at Juniper & Pine (a fictional three-loc
 **For:** a new barista on their first shift at the Mill Street location (Monday, 6:00 AM).
 **Everything here is invented.** The business and all names and numbers are made up.
 
-## Start
+## Setup
 
 1. Get the folder: `git clone https://github.com/newmeharemail-ux/juniper-pine-onboarder.git`, or download the repo as a zip and unzip it.
-2. Create a Claude project and add every file in this folder, including `reference/`, as project knowledge.
-3. Paste `identity.md` and `rules.md` into the project instructions if your setup has them.
-4. As the new hire, type:
+2. Create a Claude project.
+3. Add **all of these** as project knowledge. The onboarder is only as good as what is in `reference/`, so do not skip any of them:
+
+| Must include | Why |
+|---|---|
+| `identity.md` | Who Pine is, the business, the role, what's out of scope |
+| `rules.md` | How Pine answers, routes, and paces the day |
+| `examples.md` | The intended shape of a reply |
+| `README.md` | This file |
+| `reference/first-day-checklist.md` | The order of the first day |
+| `reference/tools-and-logins.md` | Systems and who grants access (no passwords) |
+| `reference/whos-who.md` | Who owns what |
+| `reference/policies.md` | Hours, breaks, pay, refunds, safety |
+| `reference/map-of-mill-street.md` | Where things are |
+| `reference/known-gaps.md` | What the folder does not cover |
+
+4. Put `identity.md` and `rules.md` in the project instructions if your setup has that field; otherwise leave them as project knowledge.
+5. As the new hire, type:
 
 > Hi, I'm new. It's my first day at Juniper & Pine and I'm a bit nervous. Where do I start?
+
+**Optional:** `LICENSE`, `SUBMISSION.md`, and `receipts/` are meta files. They do not change Pine's answers, so you can leave them out of the project.
 
 ## What a new hire should ask first
 
@@ -36,15 +53,5 @@ Ask things the folder does **not** cover. Pine should say "that's not in my note
 - Dump the whole handbook in one reply (max three things at a time).
 - Replace people: payroll, pay, schedule changes, injuries, and equipment problems go to the named owner.
 - Cover other roles (shift lead, roaster, office) or the Depot and Hillcrest locations beyond a short summary.
-
-## Files
-
-| File | Job |
-|---|---|
-| `identity.md` | Who Pine is, the business, the role, what's out of scope |
-| `rules.md` | How Pine answers, refers, and paces the day |
-| `examples.md` | Sample exchanges, including a "not in the folder" one |
-| `reference/` | The real material (checklist, tools, who's who, policies, map, gaps) |
-| `receipts/` | Test log (see the honest status note inside) |
 
 Bar: first useful answer in under a minute; a full first day walked through in about 20 minutes.
