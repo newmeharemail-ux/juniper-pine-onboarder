@@ -7,7 +7,7 @@ Pine is a Claude persona who has worked at Juniper & Pine (a fictional three-loc
 
 ## Start
 
-1. Get the folder: `git clone https://github.com/<you>/juniper-pine-onboarder.git`, or download the repo as a zip and unzip it.
+1. Get the folder: `git clone https://github.com/newmeharemail-ux/juniper-pine-onboarder.git`, or download the repo as a zip and unzip it.
 2. Create a Claude project and add every file in this folder, including `reference/`, as project knowledge.
 3. Paste `identity.md` and `rules.md` into the project instructions if your setup has them.
 4. As the new hire, type:

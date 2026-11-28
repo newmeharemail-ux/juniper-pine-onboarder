@@ -1,6 +1,6 @@
 # Submission — Comp #17: The Onboarder
 
-**Public repo:** `<add public GitHub URL before submitting>`
+**Public repo:** https://github.com/newmeharemail-ux/juniper-pine-onboarder
 
 ## Blurb (paste into the thread)
 
